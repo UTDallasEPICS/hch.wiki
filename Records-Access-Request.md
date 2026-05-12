@@ -1,5 +1,3 @@
-# Workflow: Records Access Request
-
 The legal and clinical process for a client to view their own records.
 
 ### Involved Pages:
