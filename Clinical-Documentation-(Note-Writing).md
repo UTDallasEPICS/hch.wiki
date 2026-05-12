@@ -1,5 +1,3 @@
-# Workflow: Clinical Documentation (Note Writing)
-
 The core clinical charting process.
 
 ### Involved Pages:
