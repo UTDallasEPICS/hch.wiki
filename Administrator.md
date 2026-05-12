@@ -1,5 +1,3 @@
-# Role: Administrator
-
 Administrators provide clinic-wide oversight. They have "superuser" access to all clinical and operational data.
 
 ### Capabilities:
