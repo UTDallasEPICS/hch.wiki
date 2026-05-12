@@ -1,13 +1,12 @@
-Clinician workflow for managing time and attendance.
+# Workflow: Schedule & Absence Management
 
-### Overview
-Clinicians track whether clients attended sessions and manage appointment changes.
+Managing time and attendance for clinical sessions.
 
-### Pages Involved
-* `/calendar`: The clinician's professional calendar.
-* `/clients/appointment-schedule-requests`: The queue of client-requested changes.
+### Involved Pages:
+- `/calendar`: FullCalendar integration for staff.
+- `/clients/appointment-schedule-requests`: Inbox for client requests.
 
-### Process
-1. **Attendance**: Clinician marks sessions as "Attended," "Late," or "Absent."
-2. **Absence Logic**: Marking an absence triggers potential "Backfill" logic for billing or rescheduling.
-3. **Request Review**: Clinician reviews requests from clients to reschedule and can either accept or deny them.
+### Description:
+1. Clinician reviews the "Schedule Requests" queue to approve or deny client-initiated changes.
+2. Clinician records client absences.
+3. Any sensitive change (like a backfilled absence) requires a `ChangeAudit` justification.
