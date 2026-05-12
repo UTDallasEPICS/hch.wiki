@@ -1,5 +1,3 @@
-# Workflow: Quality Assurance & Note Approval
-
 The administrative oversight and finalization of clinical records.
 
 ### Involved Pages:
