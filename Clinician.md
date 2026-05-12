@@ -1,5 +1,3 @@
-# Role: Clinician
-
 Clinicians are staff members responsible for clinical care. Their access is "caseload-scoped," meaning they generally only see data for clients specifically assigned to them.
 
 ### Capabilities:
