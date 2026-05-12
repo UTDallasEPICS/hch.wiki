@@ -1,5 +1,3 @@
-# Workflow: Schedule & Absence Management
-
 Managing time and attendance for clinical sessions.
 
 ### Involved Pages:
