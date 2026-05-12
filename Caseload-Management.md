@@ -1,5 +1,3 @@
-# Workflow: Caseload Management
-
 How clinicians manage their assigned clinical population.
 
 ### Involved Pages:
