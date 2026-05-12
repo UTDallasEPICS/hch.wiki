@@ -1,5 +1,3 @@
-# Client Onboarding & Intake
-
 This workflow describes the initial entry point for a new user into the HCH system.
 
 ### Overview
