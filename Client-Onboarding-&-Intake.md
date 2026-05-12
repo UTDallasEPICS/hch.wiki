@@ -1,5 +1,3 @@
-# Workflow: Client Onboarding & Intake
-
 This workflow tracks the transition of a new user from authentication to a prospective client status.
 
 ### Involved Pages:
