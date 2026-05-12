@@ -1,5 +1,3 @@
-# Integration: Email and OTP Service
-
 ### Service Used:
 Nodemailer (SMTP via Gmail or dedicated relay).
 
