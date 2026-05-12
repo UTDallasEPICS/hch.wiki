@@ -1,13 +1,12 @@
-The administrative workflow for final clinical oversight.
+# Workflow: Quality Assurance & Note Approval
 
-### Overview
-To ensure compliance, all session notes must be reviewed and approved by an Administrator.
+The administrative oversight and finalization of clinical records.
 
-### Pages Involved
-* `/clients/session-notes-approvals`: The global queue of signed notes.
-* `/audits`: System-wide audit log.
+### Involved Pages:
+- `/clients/session-notes-approvals`: List of notes awaiting countersignature.
+- `/audits`: System-wide audit log.
 
-### Process
-1. **Review**: Admin opens the pending approvals queue.
-2. **Approval**: Admin reviews the clinician's note and clicks "Approve." This marks the note as final in the database.
-3. **Compliance Audit**: Admins use the `/audits` page to see who accessed which record and when.
+### Description:
+1. Admin reviews notes signed by clinicians.
+2. Admin provides a secondary signature or sends the note back for edits.
+3. Once countersigned, the note is considered "Final" and compliant for the medical record.
