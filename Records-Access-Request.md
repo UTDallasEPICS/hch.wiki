@@ -1,16 +1,12 @@
-# Records Access Request
+# Workflow: Records Access Request
 
-A workflow for clients to legally request access to view their protected health information (PHI).
+The legal and clinical process for a client to view their own records.
 
-### Overview
-Clients do not see session notes by default. They must submit a signed request for a specific date range.
+### Involved Pages:
+- `/`: Main dashboard (Request Modal).
 
-### Pages Involved
-* `/`: Dashboard (triggers the Request Modal).
-* `SessionNotesRequestModal.vue`: The signature and date selection interface.
-
-### Process
-1. **Request Initiation**: Client clicks "Request Session Notes" on the dashboard.
-2. **Signature**: Client uses the digital signature pad to sign a legal declaration.
-3. **Submission**: The request is sent to the `session-notes-requests` table.
-4. **Staff Notification**: Clinicians and Admins receive a notification to approve or deny the request.
+### Description:
+1. Client opens the `SessionNotesRequestModal.vue`.
+2. Client signs a declaration template using the digital signature pad.
+3. Request is queued for Admin review.
+4. Once approved, notes are rendered for the client based on the approved date range.
