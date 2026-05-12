@@ -1,5 +1,3 @@
-# Workflow: Clinical Assessment (Waitlist)
-
 Once a client is promoted to the Waitlist, they establish a clinical baseline.
 
 ### Involved Pages:
