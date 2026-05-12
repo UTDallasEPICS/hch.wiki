@@ -1,5 +1,3 @@
-# Role: Client
-
 The Client role represents individuals receiving behavioral health services. Access is primarily gated by the `ClientStatus` field in the database.
 
 ### Capabilities:
