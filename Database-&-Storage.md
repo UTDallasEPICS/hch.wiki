@@ -1,5 +1,3 @@
-# Integration: Database & Storage
-
 ### Service Used:
 SQLite (via Prisma ORM) and File System Storage.
 
