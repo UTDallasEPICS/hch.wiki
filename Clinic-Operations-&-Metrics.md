@@ -1,5 +1,3 @@
-# Workflow: Clinic Operations & Metrics
-
 High-level management of clinic throughput and staff.
 
 ### Involved Pages:
