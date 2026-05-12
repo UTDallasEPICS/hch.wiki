@@ -1,5 +1,3 @@
-# Integration: Video Conferencing Service
-
 This page describes the implementation and utility of the video conferencing integration within the Hope Cope Heal portal.
 
 ---
