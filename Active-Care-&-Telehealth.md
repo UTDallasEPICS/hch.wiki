@@ -1,5 +1,3 @@
-# Workflow: Active Care & Telehealth
-
 The primary daily workflow for clients currently receiving therapy.
 
 ### Involved Pages:
